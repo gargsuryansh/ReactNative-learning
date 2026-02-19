@@ -37,16 +37,24 @@ const styles = StyleSheet.create({
     color: '#38bdf8', // neon blue
     marginBottom: 40,
   },
-  button: {
-    backgroundColor: '#22c55e', // green
-    paddingVertical: 12,
-    paddingHorizontal: 30,
-    borderRadius: 12,
-    marginTop: 20,
-    width: 200,
-    alignItems: 'center',
-    elevation: 4,
-  },
+button: {
+  backgroundColor: '#22c55e',
+  paddingVertical: 12,
+  paddingHorizontal: 30,
+  borderRadius: 12,
+  marginTop: 20,
+  width: 200,
+  alignItems: 'center',
+
+  // cross-platform shadow
+  shadowColor: '#000',
+  shadowOffset: { width: 0, height: 2 },
+  shadowOpacity: 0.25,
+  shadowRadius: 4,
+
+
+},
+
   secondaryButton: {
     backgroundColor: '#6366f1', // purple
   },
